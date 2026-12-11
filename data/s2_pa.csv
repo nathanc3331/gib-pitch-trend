@@ -644,15 +644,15 @@ Tanya Degurechaff,149,690,Jameson Poe,56,444,SFO,246,B1,2,5,1,0,0.00%,0.00%,0,0,
 Bobby Bifocals,51,212,Cash Considerations,121,977,SFO,235,T2,0,0,1,0,0.00%,0.00%,0,0,156,12,3,LAF,SPZ,SFO,WGO,WGO,,,,,100.00%
 Meat Wad,75,211,Cash Considerations,121,751,PGO,460,T2,1,0,1,0,0.00%,0.00%,0,0,156,12,3,LAF,SPZ,PGO,PGO,PGO,,,,,100.00%
 Gracie XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX,127,567,Cash Considerations,121,112,PGO,455,T2,2,0,1,0,0.00%,0.00%,0,0,156,12,3,LAF,SPZ,PGO,PGO,PGO,,,,,100.00%
-Kenny Powers,63,404,Jameson Poe,56,40,K,364,B2,0,0,1,0,,,0,0,157,12,3,SPZ,LAF,K,K,K,,,,,100.00%
-Harry “The Chosen One” Palms,146,913,Jameson Poe,56,888,HR,25,B2,1,0,1,0,,,1,1,157,12,3,SPZ,LAF,HR,HR,2B,,,,56,100.00%
-Cash Considerations,121,67,Jameson Poe,56,258,DFO,191,B2,1,0,2,0,,,0,0,157,12,3,SPZ,LAF,DFO,DFO,DFO,,,,,100.00%
-Mama Luigi,139,653,Jameson Poe,56,528,1B,125,B2,2,0,2,0,,,0,0,157,12,3,SPZ,LAF,1B,1B,1B,,,,,100.00%
-Ioe Torrent,21,98,Jameson Poe,56,770,SFO,328,B2,2,1,2,0,,,0,0,157,12,3,SPZ,LAF,SFO,WGO,SFO,,,,,100.00%
-Mex DeExtraño,94,515,Cash Considerations,121,900,PGO,385,T3,0,0,2,0,,,0,0,158,12,3,LAF,SPZ,PGO,K,K,,,,,100.00%
-Camden Yardsy,97,452,Cash Considerations,121,867,PGO,415,T3,1,0,2,0,,,0,0,158,12,3,LAF,SPZ,PGO,PGO,PGO,,,,,100.00%
-Jameson Poe,56,208,Cash Considerations,121,667,PGO,459,T3,2,0,2,0,,,0,0,158,12,3,LAF,SPZ,PGO,PGO,PGO,,,,,100.00%
-Dirtbag Darrell,39,630,Jameson Poe,56,415,DFO,215,B3,0,0,2,0,,,0,0,159,12,3,SPZ,LAF,DFO,DFO,DFO,,,,,100.00%
+Kenny Powers,63,404,Jameson Poe,56,40,K,364,B2,0,0,1,0,-2.51%,2.51%,0,0,157,12,3,SPZ,LAF,K,K,K,,,,,100.00%
+Harry “The Chosen One” Palms,146,913,Jameson Poe,56,888,HR,25,B2,1,0,1,0,2.43%,-2.43%,1,1,157,12,3,SPZ,LAF,HR,HR,2B,,,,56,100.00%
+Cash Considerations,121,67,Jameson Poe,56,258,DFO,191,B2,1,0,2,0,-4.61%,4.61%,0,0,157,12,3,SPZ,LAF,DFO,DFO,DFO,,,,,100.00%
+Mama Luigi,139,653,Jameson Poe,56,528,1B,125,B2,2,0,2,0,-2.48%,2.48%,0,0,157,12,3,SPZ,LAF,1B,1B,1B,,,,,100.00%
+Ioe Torrent,21,98,Jameson Poe,56,770,SFO,328,B2,2,1,2,0,-2.51%,2.51%,0,0,157,12,3,SPZ,LAF,SFO,WGO,SFO,,,,,100.00%
+Mex DeExtraño,94,515,Cash Considerations,121,900,PGO,385,T3,0,0,2,0,4.65%,-4.65%,0,0,158,12,3,LAF,SPZ,PGO,K,K,,,,,100.00%
+Camden Yardsy,97,452,Cash Considerations,121,867,PGO,415,T3,1,0,2,0,-2.51%,2.51%,0,0,158,12,3,LAF,SPZ,PGO,PGO,PGO,,,,,100.00%
+Jameson Poe,56,208,Cash Considerations,121,667,PGO,459,T3,2,0,2,0,-2.18%,2.18%,0,0,158,12,3,LAF,SPZ,PGO,PGO,PGO,,,,,100.00%
+Dirtbag Darrell,39,630,Jameson Poe,56,415,DFO,215,B3,0,0,2,0,-1.76%,1.76%,0,0,159,12,3,SPZ,LAF,DFO,DFO,DFO,,,,,100.00%
 Saul Pewald,20,123,Jameson Poe,56,920,DFO,203,B3,1,0,2,0,,,0,0,159,12,3,SPZ,LAF,DFO,DFO,DFO,,,,,100.00%
 Arlon Gemini,142,950,Jameson Poe,56,141,DFO,191,B3,2,0,2,0,,,0,0,159,12,3,SPZ,LAF,DFO,BB,DFO,,,,,100.00%
 Tuck,28,234,Cash Considerations,121,820,PGO,414,T4,0,0,2,0,,,0,0,160,12,3,LAF,SPZ,PGO,PGO,PGO,,,,,100.00%
@@ -690,3 +690,12 @@ Mex DeExtraño,94,417,Cash Considerations,121,445,2B,28,T7,0,6,6,1,,,2,0,166,12,
 Camden Yardsy,97,272,Cash Considerations,121,674,PGO,402,T7,0,2,6,3,,,0,0,166,12,3,LAF,SPZ,PGO,PGO,K,,,,,100.00%
 Smokey Zygowski,50,911,Cash Considerations,121,305,PGO,394,T7,1,2,6,3,,,0,0,166,12,3,LAF,SPZ,PGO,K,K,,,,,100.00%
 Tuck,28,425,Cash Considerations,121,1,PGO,424,T7,2,2,6,3,,,0,0,166,12,3,LAF,SPZ,PGO,PGO,PGO,,,,,100.00%
+CJ Brandonson,153,738,Laars Nootbaar Jr,114,199,PGO,461,T1,0,0,0,0,,,0,0,167,13,3,DTI,HON,PGO,PGO,PGO,,,,,100.00%
+Dub L. Tapper,126,350,Laars Nootbaar Jr,114,453,1B,103,T1,1,0,0,0,,,0,0,167,13,3,DTI,HON,1B,1B,1B,,,,,100.00%
+Carter Kendall,152,666,Laars Nootbaar Jr,114,201,PGO,465,T1,1,1,0,0,,,0,0,167,13,3,DTI,HON,PGO,PGO,DP,,,,,100.00%
+Gal LaCarte,128,125,Cassandra Gemini,6,648,PGO,477,B1,0,0,0,0,,,0,0,168,13,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
+Mikko LePico ,148,800,Smokey Zygowski,50,420,K,380,T1,0,0,0,0,,,0,0,169,14,3,MSR,LAF,K,K,K,,,,,100.00%
+Hard Candy,16,69,Smokey Zygowski,50,21,2B,48,T1,1,0,0,0,,,0,0,169,14,3,MSR,LAF,2B,2B,1B,,,,,100.00%
+Ioe Torrent,21,670,Tolle Booth,140,138,PGO,468,T1,0,0,0,0,,,0,0,170,15,3,SPZ,PHX,PGO,PGO,PGO,,,,,100.00%
+Tanya Degurechaff,149,515,Tolle Booth,140,27,PGO,488,T1,1,0,0,0,,,0,0,170,15,3,SPZ,PHX,PGO,PGO,PGO,,,,,100.00%
+Arlon Gemini,142,165,Tolle Booth,140,450,WGO,285,T1,2,0,0,0,,,0,0,170,15,3,SPZ,PHX,WGO,WGO,WGO,,,,,100.00%
