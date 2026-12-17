@@ -720,73 +720,75 @@ Milo Kerrigan,58,599,Liberty Biberty,37,680,1B,81,T4,0,4,0,2,4.76%,-4.76%,0,0,17
 Ben Bramly,12,777,Liberty Biberty,37,853,1B,76,T4,0,7,0,2,-13.56%,13.56%,1,0,173,13,3,SFE,STR,1B,1B,1B,37,,,,100.00%
 Pete Wheeler,44,707,Liberty Biberty,37,226,PGO,481,T4,0,7,0,3,-5.44%,5.44%,0,0,173,13,3,SFE,STR,PGO,PGO,DP,,,,,100.00%
 Wallace Grommet,7,101,Liberty Biberty,37,514,PGO,413,T4,2,6,0,3,9.83%,-9.83%,0,0,173,13,3,SFE,STR,PGO,PGO,PGO,,,,,100.00%
-Isaac Snowbender,130,69,Xavier Lopez,115,911,DFO,158,B4,0,0,0,3,-2.51%,2.51%,0,0,174,13,3,STR,SFE,DFO,BB,BB,,,,,100.00%
-CJ Brandonson,153,738,Laars Nootbaar Jr,114,199,PGO,461,T1,0,0,0,0,4.65%,-4.65%,0,0,175,14,3,DTI,HON,PGO,PGO,PGO,,,,,100.00%
-Dub L. Tapper,126,350,Laars Nootbaar Jr,114,453,1B,103,T1,1,0,0,0,-3.78%,3.78%,0,0,175,14,3,DTI,HON,1B,1B,1B,,,,,100.00%
-Carter Kendall,152,666,Laars Nootbaar Jr,114,201,PGO,465,T1,1,1,0,0,1.74%,-1.74%,0,0,175,14,3,DTI,HON,PGO,PGO,DP,,,,,100.00%
-Gal LaCarte,128,125,Cassandra Gemini,6,648,PGO,477,B1,0,0,0,0,11.44%,-11.44%,0,0,176,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
-Dātsu Yoshoku,14,648,Cassandra Gemini,6,307,K,341,B1,1,0,0,0,-5.61%,5.61%,0,0,176,14,3,HON,DTI,K,K,K,,,,,100.00%
-Diana Quick,143,1,Cassandra Gemini,6,747,WGO,254,B1,2,0,0,0,-2.79%,2.79%,0,0,176,14,3,HON,DTI,WGO,WGO,WGO,,,,,100.00%
-Tachyon Lightspeed,104,377,Laars Nootbaar Jr,114,700,SFO,323,T2,0,0,0,0,-2.36%,2.36%,0,0,177,14,3,DTI,HON,SFO,SFO,SFO,,,,,100.00%
-Apollo Visionnaire,41,777,Laars Nootbaar Jr,114,99,SFO,322,T2,1,0,0,0,12.88%,-12.88%,0,0,177,14,3,DTI,HON,SFO,WGO,SFO,,,,,100.00%
-Corn Barn,99,432,Laars Nootbaar Jr,114,827,K,395,T2,2,0,0,0,-1.79%,1.79%,0,0,177,14,3,DTI,HON,K,K,K,,,,,100.00%
-Rósmundur,19,228,Cassandra Gemini,6,700,PGO,472,B2,0,0,0,0,-2.72%,2.72%,0,0,178,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
-T.J. Oatman,74,456,Cassandra Gemini,6,525,1B,69,B2,1,0,0,0,5.11%,-5.11%,0,0,178,14,3,HON,DTI,1B,1B,1B,,,,,100.00%
-Rich Mahogany,150,111,Cassandra Gemini,6,679,PGO,432,B2,1,1,0,0,-4.15%,4.15%,0,0,178,14,3,HON,DTI,PGO,PGO,DP,,,,,100.00%
-Mason Troy Adams,133,567,Laars Nootbaar Jr,114,333,WGO,234,T3,0,0,0,0,13.21%,-13.21%,0,0,179,14,3,DTI,HON,WGO,WGO,WGO,,,,,100.00%
-Cassandra Gemini,6,451,Laars Nootbaar Jr,114,172,WGO,279,T3,1,0,0,0,-4.46%,4.46%,0,0,179,14,3,DTI,HON,WGO,WGO,WGO,,,,,100.00%
-MILKBOY,59,225,Laars Nootbaar Jr,114,99,DFO,126,T3,2,0,0,0,-3.11%,3.11%,0,0,179,14,3,DTI,HON,DFO,BB,1B,,,,,100.00%
-Tingus Pingus,55,760,Cassandra Gemini,6,246,PGO,486,B3,0,0,0,0,3.03%,-3.03%,0,0,180,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
-Takeda Takahashi,62,219,Cassandra Gemini,6,378,BB,159,B3,1,0,0,0,-5.72%,5.72%,0,0,180,14,3,HON,DTI,BB,BB,BB,,,,,100.00%
-Laars Nootbaar Jr,114,420,Cassandra Gemini,6,814,K,394,B3,1,1,0,0,11.83%,-11.83%,0,0,180,14,3,HON,DTI,K,K,K,,,,,100.00%
-Gal LaCarte,128,606,Cassandra Gemini,6,960,K,354,B3,2,1,0,0,4.18%,-4.18%,0,0,180,14,3,HON,DTI,K,K,K,,,,,100.00%
-CJ Brandonson,153,230,Laars Nootbaar Jr,114,821,K,409,T4,0,0,0,0,6.96%,-6.96%,0,0,181,14,3,DTI,HON,K,K,K,,,,,100.00%
-Dub L. Tapper,126,700,Laars Nootbaar Jr,114,1,SFO,301,T4,1,0,0,0,5.32%,-5.32%,0,0,181,14,3,DTI,HON,SFO,SFO,WGO,,,,,100.00%
-Carter Kendall,152,777,Laars Nootbaar Jr,114,333,K,444,T4,2,0,0,0,0.92%,-0.92%,0,0,181,14,3,DTI,HON,K,K,PGO,,,,,100.00%
-Dātsu Yoshoku,14,500,Cassandra Gemini,6,500,HR,0,B4,0,0,0,0,-0.49%,0.49%,1,1,182,14,3,HON,DTI,HR,HR,HR,,,,6,100.00%
-Diana Quick,143,500,Cassandra Gemini,6,237,SFO,263,B4,0,0,1,0,-0.31%,0.31%,0,0,182,14,3,HON,DTI,SFO,WGO,WGO,,,,,100.00%
-Rósmundur,19,343,Cassandra Gemini,6,642,SFO,299,B4,1,0,1,0,3.69%,-3.69%,0,0,182,14,3,HON,DTI,SFO,WGO,WGO,,,,,100.00%
-T.J. Oatman,74,888,Cassandra Gemini,6,206,K,318,B4,2,0,1,0,-2.79%,2.79%,0,0,182,14,3,HON,DTI,K,K,SFO,,,,,100.00%
-Tachyon Lightspeed,104,1,Laars Nootbaar Jr,114,121,1B,120,T5,0,0,1,0,2.90%,-2.90%,0,0,183,14,3,DTI,HON,1B,BB,1B,,,,,100.00%
-Apollo Visionnaire,41,576,Laars Nootbaar Jr,114,900,SFO,324,T5,0,1,1,0,8.48%,-8.48%,0,0,183,14,3,DTI,HON,SFO,WGO,SFO,,,,,100.00%
-Corn Barn,99,722,Laars Nootbaar Jr,114,676,1B,46,T5,1,1,1,0,-2.51%,2.51%,0,0,183,14,3,DTI,HON,1B,1B,1B,,,,,100.00%
-Mason Troy Adams,133,676,Laars Nootbaar Jr,114,499,DFO,177,T5,1,4,1,0,-2.18%,2.18%,0,0,183,14,3,DTI,HON,DFO,DFO,DFO,,,,,100.00%
-Cassandra Gemini,6,323,Laars Nootbaar Jr,114,600,WGO,277,T5,2,5,1,0,-1.76%,1.76%,0,0,183,14,3,DTI,HON,WGO,WGO,WGO,,,,,100.00%
-Rich Mahogany,150,277,Cassandra Gemini,6,804,PGO,473,B5,0,0,1,0,2.76%,-2.76%,0,0,184,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
-Tingus Pingus,55,100,Cassandra Gemini,6,589,PGO,489,B5,1,0,1,0,3.57%,-3.57%,0,0,184,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
-Takeda Takahashi,62,,Cassandra Gemini,6,,#N/A,,B5,2,0,1,0,-0.91%,0.91%,0,0,184,14,3,HON,DTI,N/A,N/A,#N/A,,,,,900.00%
-Boby Chadwick,45,13,Laars Nootbaar Jr,114,430,K,417,T6,0,0,1,0,-6.82%,6.82%,0,0,185,14,3,DTI,HON,K,K,PGO,,,,,100.00%
-CJ Brandonson,153,115,Laars Nootbaar Jr,114,332,DFO,217,T6,1,0,1,0,11.11%,-11.11%,0,0,185,14,3,DTI,HON,DFO,DFO,DFO,,,,,100.00%
-Dub L. Tapper,126,111,Laars Nootbaar Jr,114,89,HR,22,T6,2,0,1,0,2.41%,-2.41%,1,1,185,14,3,DTI,HON,HR,HR,2B,,,,114,100.00%
-Carter Kendall,152,343,Laars Nootbaar Jr,114,323,2B,20,T6,2,0,1,1,-5.54%,5.54%,0,0,185,14,3,DTI,HON,2B,2B,2B,,,,,100.00%
-Tachyon Lightspeed,104,711,Laars Nootbaar Jr,114,976,WGO,265,T6,2,2,1,1,3.46%,-3.46%,0,0,185,14,3,DTI,HON,WGO,DFO,WGO,,,,,100.00%
-Laars Nootbaar Jr,114,611,Cassandra Gemini,6,904,K,293,B6,0,0,1,1,6.83%,-6.83%,0,0,186,14,3,HON,DTI,K,K,WGO,,,,,100.00%
-Gal LaCarte,128,343,Cassandra Gemini,6,533,1B,190,B6,1,0,1,1,-4.45%,4.45%,0,0,186,14,3,HON,DTI,1B,BB,DFO,,,,,100.00%
-Dātsu Yoshoku,14,343,Cassandra Gemini,6,688,K,345,B6,1,1,1,1,-5.41%,5.41%,0,0,186,14,3,HON,DTI,K,K,K,,,,,100.00%
-Diana Quick,143,2,Cassandra Gemini,6,94,1B,92,B6,2,1,1,1,-2.00%,2.00%,0,0,186,14,3,HON,DTI,1B,1B,1B,,,,,100.00%
-Rósmundur,19,134,Cassandra Gemini,6,731,K,403,B6,2,5,1,1,-1.83%,1.83%,0,0,186,14,3,HON,DTI,K,PGO,K,,,,,100.00%
-Apollo Visionnaire,41,250,JZ (but not the rapper),102,856,K,394,T7,0,0,1,1,-1.56%,1.56%,0,0,187,14,3,DTI,HON,K,K,K,,,,,100.00%
-Corn Barn,99,332,JZ (but not the rapper),102,344,2B,12,T7,1,0,1,1,3.96%,-3.96%,0,0,187,14,3,DTI,HON,2B,2B,HR,,,,,100.00%
-Mikko LePico ,148,800,Smokey Zygowski,50,420,K,380,T1,0,0,0,0,-4.01%,4.01%,0,0,188,15,3,MSR,LAF,K,K,K,,,,,100.00%
-Hard Candy,16,69,Smokey Zygowski,50,21,2B,48,T1,1,0,0,0,-3.44%,3.44%,0,1,188,15,3,MSR,LAF,2B,2B,1B,,,,,100.00%
-Kries Von Kriestalhauser From The Kriestalhauser Region of Germany,93,780,Smokey Zygowski,50,5,SFO,225,T1,1,2,0,0,16.49%,-16.49%,0,0,188,15,3,MSR,LAF,SFO,DFO,DFO,,,,,100.00%
-Rich Driver,72,890,Smokey Zygowski,50,21,BB,131,T1,2,2,0,0,-6.01%,6.01%,0,0,188,15,3,MSR,LAF,BB,BB,1B,,,,,100.00%
-Horrid Shithead,33,631,Smokey Zygowski,50,741,1B,110,T1,2,4,0,0,-3.07%,3.07%,1,0,188,15,3,MSR,LAF,1B,1B,1B,,50,,,100.00%
-Arby Eye,113,449,Smokey Zygowski,50,1000,PGO,449,T1,2,5,0,1,-2.77%,2.77%,0,0,188,15,3,MSR,LAF,PGO,PGO,PGO,,,,,100.00%
-Tuck,28,795,Flying Fish,31,569,DFO,226,B1,0,0,0,1,2.37%,-2.37%,0,0,189,15,3,LAF,MSR,DFO,DFO,DFO,,,,,100.00%
-Brumbpo Tungus,22,197,Flying Fish,31,715,PGO,482,B1,1,0,0,1,-4.64%,4.64%,0,0,189,15,3,LAF,MSR,PGO,PGO,PGO,,,,,100.00%
-Chub Caulker,34,42,Flying Fish,31,10,HR,32,B1,2,0,0,1,-3.58%,3.58%,1,1,189,15,3,LAF,MSR,HR,3B,2B,,,,31,100.00%
-Matikane Fukukitaru,61,333,Flying Fish,31,500,DFO,167,B1,2,0,1,1,-3.19%,3.19%,0,0,189,15,3,LAF,MSR,DFO,BB,BB,,,,,100.00%
-Ethan Lee,141,222,Smokey Zygowski,50,966,SFO,256,T2,0,0,1,1,-2.75%,2.75%,0,0,190,15,3,MSR,LAF,SFO,WGO,WGO,,,,,100.00%
-Butt Chugwater,103,11,Smokey Zygowski,50,48,2B,37,T2,1,0,1,1,-3.43%,3.43%,0,1,190,15,3,MSR,LAF,2B,2B,2B,,,,,100.00%
-Flying Fish,31,715,Smokey Zygowski,50,249,PGO,466,T2,1,2,1,1,-3.17%,3.17%,0,0,190,15,3,MSR,LAF,PGO,PGO,PGO,,,,,100.00%
-Mikko LePico ,148,801,Smokey Zygowski,50,761,2B,40,T2,2,2,1,1,-2.87%,2.87%,1,0,190,15,3,MSR,LAF,2B,2B,2B,,50,,,100.00%
-Hard Candy,16,123,Smokey Zygowski,50,844,SFO,279,T2,2,2,1,2,-4.31%,4.31%,0,0,190,15,3,MSR,LAF,SFO,WGO,WGO,,,,,100.00%
-Meat Wad,75,901,Flying Fish,31,555,K,346,B2,0,0,1,2,3.47%,-3.47%,0,0,191,15,3,LAF,MSR,K,K,K,,,,,100.00%
-Gracie XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX,127,620,Flying Fish,31,555,1B,65,B2,1,0,1,2,-4.01%,4.01%,0,0,191,15,3,LAF,MSR,1B,1B,1B,,,,,100.00%
-Mex DeExtraño,94,101,Flying Fish,31,555,PGO,454,B2,1,1,1,2,,,0,0,191,15,3,LAF,MSR,PGO,PGO,DP,,,,,100.00%
-Kries Von Kriestalhauser From The Kriestalhauser Region of Germany,93,913,Smokey Zygowski,50,901,HR,12,T3,0,0,1,2,,,1,1,192,15,3,MSR,LAF,HR,HR,HR,,,,50,100.00%
-Rich Driver,72,850,Smokey Zygowski,50,881,2B,31,T3,0,0,1,3,,,0,1,192,15,3,MSR,LAF,2B,2B,2B,,,,,100.00%
+Isaac Snowbender,130,69,Xavier Lopez,115,911,DFO,158,B4,0,0,0,3,10.32%,-10.32%,0,0,174,13,3,STR,SFE,DFO,BB,BB,,,,,100.00%
+CJ Brandonson,153,738,Laars Nootbaar Jr,114,199,PGO,461,T1,0,0,0,0,-25.23%,25.23%,0,0,175,14,3,DTI,HON,PGO,PGO,PGO,,,,,100.00%
+Dub L. Tapper,126,350,Laars Nootbaar Jr,114,453,1B,103,T1,1,0,0,0,-2.51%,2.51%,0,0,175,14,3,DTI,HON,1B,1B,1B,,,,,100.00%
+Carter Kendall,152,666,Laars Nootbaar Jr,114,201,PGO,465,T1,1,1,0,0,4.65%,-4.65%,0,0,175,14,3,DTI,HON,PGO,PGO,DP,,,,,100.00%
+Gal LaCarte,128,125,Cassandra Gemini,6,648,PGO,477,B1,0,0,0,0,-3.78%,3.78%,0,0,176,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
+Dātsu Yoshoku,14,648,Cassandra Gemini,6,307,K,341,B1,1,0,0,0,1.74%,-1.74%,0,0,176,14,3,HON,DTI,K,K,K,,,,,100.00%
+Diana Quick,143,1,Cassandra Gemini,6,747,WGO,254,B1,2,0,0,0,11.44%,-11.44%,0,0,176,14,3,HON,DTI,WGO,WGO,WGO,,,,,100.00%
+Tachyon Lightspeed,104,377,Laars Nootbaar Jr,114,700,SFO,323,T2,0,0,0,0,-5.61%,5.61%,0,0,177,14,3,DTI,HON,SFO,SFO,SFO,,,,,100.00%
+Apollo Visionnaire,41,777,Laars Nootbaar Jr,114,99,SFO,322,T2,1,0,0,0,-2.79%,2.79%,0,0,177,14,3,DTI,HON,SFO,WGO,SFO,,,,,100.00%
+Corn Barn,99,432,Laars Nootbaar Jr,114,827,K,395,T2,2,0,0,0,-2.36%,2.36%,0,0,177,14,3,DTI,HON,K,K,K,,,,,100.00%
+Rósmundur,19,228,Cassandra Gemini,6,700,PGO,472,B2,0,0,0,0,12.88%,-12.88%,0,0,178,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
+T.J. Oatman,74,456,Cassandra Gemini,6,525,1B,69,B2,1,0,0,0,-1.79%,1.79%,0,0,178,14,3,HON,DTI,1B,1B,1B,,,,,100.00%
+Rich Mahogany,150,111,Cassandra Gemini,6,679,PGO,432,B2,1,1,0,0,-2.72%,2.72%,0,0,178,14,3,HON,DTI,PGO,PGO,DP,,,,,100.00%
+Mason Troy Adams,133,567,Laars Nootbaar Jr,114,333,WGO,234,T3,0,0,0,0,5.11%,-5.11%,0,0,179,14,3,DTI,HON,WGO,WGO,WGO,,,,,100.00%
+Cassandra Gemini,6,451,Laars Nootbaar Jr,114,172,WGO,279,T3,1,0,0,0,-4.15%,4.15%,0,0,179,14,3,DTI,HON,WGO,WGO,WGO,,,,,100.00%
+MILKBOY,59,225,Laars Nootbaar Jr,114,99,DFO,126,T3,2,0,0,0,13.21%,-13.21%,0,0,179,14,3,DTI,HON,DFO,BB,1B,,,,,100.00%
+Tingus Pingus,55,760,Cassandra Gemini,6,246,PGO,486,B3,0,0,0,0,-4.46%,4.46%,0,0,180,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
+Takeda Takahashi,62,219,Cassandra Gemini,6,378,BB,159,B3,1,0,0,0,-3.11%,3.11%,0,0,180,14,3,HON,DTI,BB,BB,BB,,,,,100.00%
+Laars Nootbaar Jr,114,420,Cassandra Gemini,6,814,K,394,B3,1,1,0,0,3.03%,-3.03%,0,0,180,14,3,HON,DTI,K,K,K,,,,,100.00%
+Gal LaCarte,128,606,Cassandra Gemini,6,960,K,354,B3,2,1,0,0,-5.72%,5.72%,0,0,180,14,3,HON,DTI,K,K,K,,,,,100.00%
+CJ Brandonson,153,230,Laars Nootbaar Jr,114,821,K,409,T4,0,0,0,0,11.83%,-11.83%,0,0,181,14,3,DTI,HON,K,K,K,,,,,100.00%
+Dub L. Tapper,126,700,Laars Nootbaar Jr,114,1,SFO,301,T4,1,0,0,0,4.18%,-4.18%,0,0,181,14,3,DTI,HON,SFO,SFO,WGO,,,,,100.00%
+Carter Kendall,152,777,Laars Nootbaar Jr,114,333,K,444,T4,2,0,0,0,6.96%,-6.96%,0,0,181,14,3,DTI,HON,K,K,PGO,,,,,100.00%
+Dātsu Yoshoku,14,500,Cassandra Gemini,6,500,HR,0,B4,0,0,0,0,5.32%,-5.32%,1,1,182,14,3,HON,DTI,HR,HR,HR,,,,6,100.00%
+Diana Quick,143,500,Cassandra Gemini,6,237,SFO,263,B4,0,0,1,0,0.92%,-0.92%,0,0,182,14,3,HON,DTI,SFO,WGO,WGO,,,,,100.00%
+Rósmundur,19,343,Cassandra Gemini,6,642,SFO,299,B4,1,0,1,0,-0.49%,0.49%,0,0,182,14,3,HON,DTI,SFO,WGO,WGO,,,,,100.00%
+T.J. Oatman,74,888,Cassandra Gemini,6,206,K,318,B4,2,0,1,0,-0.31%,0.31%,0,0,182,14,3,HON,DTI,K,K,SFO,,,,,100.00%
+Tachyon Lightspeed,104,1,Laars Nootbaar Jr,114,121,1B,120,T5,0,0,1,0,3.69%,-3.69%,0,0,183,14,3,DTI,HON,1B,BB,1B,,,,,100.00%
+Apollo Visionnaire,41,576,Laars Nootbaar Jr,114,900,SFO,324,T5,0,1,1,0,-2.79%,2.79%,0,0,183,14,3,DTI,HON,SFO,WGO,SFO,,,,,100.00%
+Corn Barn,99,722,Laars Nootbaar Jr,114,676,1B,46,T5,1,1,1,0,2.90%,-2.90%,0,0,183,14,3,DTI,HON,1B,1B,1B,,,,,100.00%
+Mason Troy Adams,133,676,Laars Nootbaar Jr,114,499,DFO,177,T5,1,4,1,0,8.48%,-8.48%,0,0,183,14,3,DTI,HON,DFO,DFO,DFO,,,,,100.00%
+Cassandra Gemini,6,323,Laars Nootbaar Jr,114,600,WGO,277,T5,2,5,1,0,-7.04%,7.04%,0,0,183,14,3,DTI,HON,WGO,WGO,WGO,,,,,100.00%
+Rich Mahogany,150,277,Cassandra Gemini,6,804,PGO,473,B5,0,0,1,0,13.75%,-13.75%,0,0,184,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
+Tingus Pingus,55,100,Cassandra Gemini,6,589,PGO,489,B5,1,0,1,0,-5.96%,5.96%,0,0,184,14,3,HON,DTI,PGO,PGO,PGO,,,,,100.00%
+Takeda Takahashi,62,,Cassandra Gemini,6,,#N/A,,B5,2,0,1,0,-2.51%,2.51%,0,0,184,14,3,HON,DTI,N/A,N/A,#N/A,,,,,900.00%
+Boby Chadwick,45,13,Laars Nootbaar Jr,114,430,K,417,T6,0,0,1,0,-2.18%,2.18%,0,0,185,14,3,DTI,HON,K,K,PGO,,,,,100.00%
+CJ Brandonson,153,115,Laars Nootbaar Jr,114,332,DFO,217,T6,1,0,1,0,-1.76%,1.76%,0,0,185,14,3,DTI,HON,DFO,DFO,DFO,,,,,100.00%
+Dub L. Tapper,126,111,Laars Nootbaar Jr,114,89,HR,22,T6,2,0,1,0,2.76%,-2.76%,1,1,185,14,3,DTI,HON,HR,HR,2B,,,,114,100.00%
+Carter Kendall,152,343,Laars Nootbaar Jr,114,323,2B,20,T6,2,0,1,1,3.57%,-3.57%,0,0,185,14,3,DTI,HON,2B,2B,2B,,,,,100.00%
+Tachyon Lightspeed,104,711,Laars Nootbaar Jr,114,976,WGO,265,T6,2,2,1,1,-0.91%,0.91%,0,0,185,14,3,DTI,HON,WGO,DFO,WGO,,,,,100.00%
+Laars Nootbaar Jr,114,611,Cassandra Gemini,6,904,K,293,B6,0,0,1,1,-6.82%,6.82%,0,0,186,14,3,HON,DTI,K,K,WGO,,,,,100.00%
+Gal LaCarte,128,343,Cassandra Gemini,6,533,1B,190,B6,1,0,1,1,11.11%,-11.11%,0,0,186,14,3,HON,DTI,1B,BB,DFO,,,,,100.00%
+Dātsu Yoshoku,14,343,Cassandra Gemini,6,688,K,345,B6,1,1,1,1,2.41%,-2.41%,0,0,186,14,3,HON,DTI,K,K,K,,,,,100.00%
+Diana Quick,143,2,Cassandra Gemini,6,94,1B,92,B6,2,1,1,1,-5.54%,5.54%,0,0,186,14,3,HON,DTI,1B,1B,1B,,,,,100.00%
+Rósmundur,19,134,Cassandra Gemini,6,731,K,403,B6,2,5,1,1,3.46%,-3.46%,0,0,186,14,3,HON,DTI,K,PGO,K,,,,,100.00%
+Apollo Visionnaire,41,250,JZ (but not the rapper),102,856,K,394,T7,0,0,1,1,6.83%,-6.83%,0,0,187,14,3,DTI,HON,K,K,K,,,,,100.00%
+Corn Barn,99,332,JZ (but not the rapper),102,344,2B,12,T7,1,0,1,1,-4.45%,4.45%,0,0,187,14,3,DTI,HON,2B,2B,HR,,,,,100.00%
+Mason Troy Adams,133,327,JZ (but not the rapper),102,232,1B,95,T7,1,2,1,1,-5.41%,5.41%,0,0,187,14,3,DTI,HON,1B,1B,1B,,,,,100.00%
+Cassandra Gemini,6,808,JZ (but not the rapper),102,300,PGO,492,T7,1,5,1,1,-2.00%,2.00%,0,0,187,14,3,DTI,HON,PGO,PGO,DP,,,,,100.00%
+Mikko LePico ,148,800,Smokey Zygowski,50,420,K,380,T1,0,0,0,0,-1.83%,1.83%,0,0,188,15,3,MSR,LAF,K,K,K,,,,,100.00%
+Hard Candy,16,69,Smokey Zygowski,50,21,2B,48,T1,1,0,0,0,-1.56%,1.56%,0,1,188,15,3,MSR,LAF,2B,2B,1B,,,,,100.00%
+Kries Von Kriestalhauser From The Kriestalhauser Region of Germany,93,780,Smokey Zygowski,50,5,SFO,225,T1,1,2,0,0,3.96%,-3.96%,0,0,188,15,3,MSR,LAF,SFO,DFO,DFO,,,,,100.00%
+Rich Driver,72,890,Smokey Zygowski,50,21,BB,131,T1,2,2,0,0,-4.01%,4.01%,0,0,188,15,3,MSR,LAF,BB,BB,1B,,,,,100.00%
+Horrid Shithead,33,631,Smokey Zygowski,50,741,1B,110,T1,2,4,0,0,-3.44%,3.44%,1,0,188,15,3,MSR,LAF,1B,1B,1B,,50,,,100.00%
+Arby Eye,113,449,Smokey Zygowski,50,1000,PGO,449,T1,2,5,0,1,16.49%,-16.49%,0,0,188,15,3,MSR,LAF,PGO,PGO,PGO,,,,,100.00%
+Tuck,28,795,Flying Fish,31,569,DFO,226,B1,0,0,0,1,-6.01%,6.01%,0,0,189,15,3,LAF,MSR,DFO,DFO,DFO,,,,,100.00%
+Brumbpo Tungus,22,197,Flying Fish,31,715,PGO,482,B1,1,0,0,1,-3.07%,3.07%,0,0,189,15,3,LAF,MSR,PGO,PGO,PGO,,,,,100.00%
+Chub Caulker,34,42,Flying Fish,31,10,HR,32,B1,2,0,0,1,-2.77%,2.77%,1,1,189,15,3,LAF,MSR,HR,3B,2B,,,,31,100.00%
+Matikane Fukukitaru,61,333,Flying Fish,31,500,DFO,167,B1,2,0,1,1,2.37%,-2.37%,0,0,189,15,3,LAF,MSR,DFO,BB,BB,,,,,100.00%
+Ethan Lee,141,222,Smokey Zygowski,50,966,SFO,256,T2,0,0,1,1,-4.64%,4.64%,0,0,190,15,3,MSR,LAF,SFO,WGO,WGO,,,,,100.00%
+Butt Chugwater,103,11,Smokey Zygowski,50,48,2B,37,T2,1,0,1,1,-3.58%,3.58%,0,1,190,15,3,MSR,LAF,2B,2B,2B,,,,,100.00%
+Flying Fish,31,715,Smokey Zygowski,50,249,PGO,466,T2,1,2,1,1,-3.19%,3.19%,0,0,190,15,3,MSR,LAF,PGO,PGO,PGO,,,,,100.00%
+Mikko LePico ,148,801,Smokey Zygowski,50,761,2B,40,T2,2,2,1,1,-2.75%,2.75%,1,0,190,15,3,MSR,LAF,2B,2B,2B,,50,,,100.00%
+Hard Candy,16,123,Smokey Zygowski,50,844,SFO,279,T2,2,2,1,2,-3.43%,3.43%,0,0,190,15,3,MSR,LAF,SFO,WGO,WGO,,,,,100.00%
+Meat Wad,75,901,Flying Fish,31,555,K,346,B2,0,0,1,2,-3.17%,3.17%,0,0,191,15,3,LAF,MSR,K,K,K,,,,,100.00%
+Gracie XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX,127,620,Flying Fish,31,555,1B,65,B2,1,0,1,2,-2.87%,2.87%,0,0,191,15,3,LAF,MSR,1B,1B,1B,,,,,100.00%
+Mex DeExtraño,94,101,Flying Fish,31,555,PGO,454,B2,1,1,1,2,-4.31%,4.31%,0,0,191,15,3,LAF,MSR,PGO,PGO,DP,,,,,100.00%
+Kries Von Kriestalhauser From The Kriestalhauser Region of Germany,93,913,Smokey Zygowski,50,901,HR,12,T3,0,0,1,2,3.47%,-3.47%,1,1,192,15,3,MSR,LAF,HR,HR,HR,,,,50,100.00%
+Rich Driver,72,850,Smokey Zygowski,50,881,2B,31,T3,0,0,1,3,-4.01%,4.01%,0,1,192,15,3,MSR,LAF,2B,2B,2B,,,,,100.00%
 Horrid Shithead,33,640,Smokey Zygowski,50,655,2B,15,T3,0,2,1,3,,,1,1,192,15,3,MSR,LAF,2B,2B,3B,,50,,,100.00%
 Arby Eye,113,794,Smokey Zygowski,50,818,3B,24,T3,0,2,1,4,,,1,0,192,15,3,MSR,LAF,3B,2B,2B,,50,,,100.00%
 Ethan Lee,141,323,Jameson Poe,56,560,WGO,237,T3,0,3,1,5,,,1,0,192,15,3,MSR,LAF,WGO,DFO,WGO,,,,,100.00%
@@ -794,8 +796,11 @@ Butt Chugwater,103,827,Jameson Poe,56,612,WGO,215,T3,1,0,1,6,,,0,0,192,15,3,MSR,
 Flying Fish,31,315,Jameson Poe,56,972,K,343,T3,2,0,1,6,,,0,0,192,15,3,MSR,LAF,K,K,K,,,,,100.00%
 Camden Yardsy,97,55,Flying Fish,31,1000,2B,55,B3,0,0,1,6,,,0,1,193,15,3,LAF,MSR,2B,1B,1B,,,,,100.00%
 Jameson Poe,56,46,Flying Fish,31,355,K,309,B3,0,2,1,6,,,0,0,193,15,3,LAF,MSR,K,K,SFO,,,,,100.00%
-Tuck,28,487,Flying Fish,31,420,1B,67,B3,1,2,1,6,,,0,0,193,15,3,LAF,MSR,1B,1B,1B,,,,,100.00%
-Brumbpo Tungus,22,661,Flying Fish,31,717,2B,56,B3,1,5,1,6,,,1,0,193,15,3,LAF,MSR,2B,2B,1B,31,,,,100.00%
+Tuck,28,487,Flying Fish,31,420,1B,67,B3,1,2,1,6,,,0,1,193,15,3,LAF,MSR,1B,1B,1B,,,,,100.00%
+Brumbpo Tungus,22,661,Flying Fish,31,717,2B,56,B3,1,5,1,6,,,1,1,193,15,3,LAF,MSR,2B,2B,1B,31,,,,100.00%
+Chub Caulker,34,742,Annie Arizona,54,108,K,366,B3,1,6,2,6,,,0,0,193,15,3,LAF,MSR,K,K,K,,,,,200.00%
+Matikane Fukukitaru,61,108,Annie Arizona,54,136,2B,28,B3,2,6,2,6,,,2,0,193,15,3,LAF,MSR,2B,2B,2B,31,31,,,100.00%
+Meat Wad,75,456,Annie Arizona,54,222,WGO,234,B3,2,2,4,6,,,0,0,193,15,3,LAF,MSR,WGO,WGO,WGO,,,,,100.00%
 Ioe Torrent,21,670,Tolle Booth,140,138,PGO,468,T1,0,0,0,0,,,0,0,194,16,3,SPZ,PHX,PGO,PGO,PGO,,,,,100.00%
 Tanya Degurechaff,149,515,Tolle Booth,140,27,PGO,488,T1,1,0,0,0,,,0,0,194,16,3,SPZ,PHX,PGO,PGO,PGO,,,,,100.00%
 Arlon Gemini,142,165,Tolle Booth,140,450,WGO,285,T1,2,0,0,0,,,0,0,194,16,3,SPZ,PHX,WGO,WGO,WGO,,,,,100.00%
